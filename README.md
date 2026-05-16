@@ -8,10 +8,9 @@ Unity ile geliştirdiğim 2D yılan oyununun **kaynak kodları**. Klasik snake m
 
 ## Ekran Görüntüleri
 
-<!-- TODO: Ekran görüntülerini buraya ekle -->
-![Main Menu](screenshots/main-menu.png)
-![Gameplay](screenshots/gameplay.png)
-![Game Over](screenshots/game-over.png)
+![Main Menu](Screenshots/main-menu.png)
+![Gameplay](Screenshots/gameplay.png)
+![Game Over](Screenshots/game-over.png)
 
 ---
 
